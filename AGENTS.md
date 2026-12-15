@@ -45,3 +45,5 @@ php artisan boost:install
 
 Boost replaces these bootstrap instructions with guidelines tailored to the application. After installation, read `AGENTS.md` again and continue with the user's original request using the generated guidelines.
 </laravel-boost-guidelines>
+
+<div> <h3>Informação de Avaliação do Projeto (PWS1 / Cloud)</h3> <p><strong>Aluno:</strong> Álvaro — [Coloca\_Aqui\_o\_Teu\_Numero\_de\_Aluno]</p> <p><strong>Versão da Aplicação:</strong> <span>v1.0</span></p> <p><strong>Caminho do Pedido:</strong> Browser → DNS → Firewall da Cloud (Azure NSG) → Firewall da VM (UFW) → Nginx (HTTPS) → Contentor Docker (Laravel)</p> </div>
