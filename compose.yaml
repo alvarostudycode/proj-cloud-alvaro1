@@ -3,6 +3,8 @@ services:
     build: .
     image: cinema-app-laravel:1.0
     restart: unless-stopped
+    volumes:
+    - .:/var/www/html
     environment:
       DB_HOST: db
       DB_PORT: 3306
