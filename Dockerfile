@@ -4,7 +4,7 @@ WORKDIR /app
 COPY . .
 RUN composer install --no-dev --prefer-dist --optimize-autoloader --no-scripts
 
-FROM php:8.2-fpm-alpine
+FROM php:8.4-fpm-alpine
 
 WORKDIR /var/www/html
 
