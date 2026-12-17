@@ -7,7 +7,7 @@
         <h3>Informação de Avaliação do Projeto (PWS1 / Cloud)</h3>
 
         <p>
-            <strong>Aluno:</strong> Álvaro — a22510018
+            <strong>Aluno:</strong> Álvaro Mota — a22510018
         </p>
 
         <p>
