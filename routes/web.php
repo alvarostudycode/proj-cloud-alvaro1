@@ -20,6 +20,8 @@ Route::get('/realizadores/{realizador}', [RealizadorController::class, 'show'])
     ->whereNumber('realizador')
     ->name('realizadores.show');
 
+Route::view('/arquitetura', 'arquitetura')->name('arquitetura');
+
 Route::fallback(function () {
     return response()->view('errors.404', [], 404);
 });
