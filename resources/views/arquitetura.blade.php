@@ -6,7 +6,7 @@
     <div class="cartao">
         <h1>Arquitetura da Solução</h1>
         <p><strong>Aluno:</strong> Álvaro Mota — a22510018</p>
-        <p><strong>Versão da Aplicação:</strong> v2.0</p>
+        <p><strong>Versão da Aplicação:</strong> v2.1</p>
 
         <h3>DNS</h3>
         <p>app.thedomain34050.me e portal.thedomain34050.me têm registos A para o mesmo IP, 9.205.252.120. O Nginx distingue os pedidos pelo nome.</p>
