@@ -1,3 +1,4 @@
+
 <header>
     <div class="contentor">
         <nav>
@@ -22,6 +23,12 @@
                    class="topo-link"
                    @if (request()->routeIs('realizadores.*')) aria-current="page" @endif>
                     Lista de Realizadores
+                </a>
+
+                <a href="{{ route('arquitetura') }}"
+                   class="topo-link"
+                   @if (request()->routeIs('arquitetura')) aria-current="page" @endif>
+                    Arquitetura
                 </a>
             </div>
         </nav>

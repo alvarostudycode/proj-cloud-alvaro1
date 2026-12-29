@@ -1,9 +1,10 @@
+
 @extends('layouts.app')
 
 @section('titulo', 'Página Inicial')
 
 @section('conteudo')
-    <div>
+    <div class="cartao" style="margin-bottom: 2.25rem;">
         <h3>Informação de Avaliação do Projeto (PWS1 / Cloud)</h3>
 
         <p>
@@ -11,7 +12,7 @@
         </p>
 
         <p>
-            <strong>Versão da Aplicação:</strong> v1.0
+            <strong>Versão da Aplicação:</strong> v2.0
         </p>
 
         <p>
@@ -19,6 +20,12 @@
             Browser → DNS → Firewall da Cloud (Azure NSG) →
             Firewall da VM (UFW) → Nginx (HTTPS) →
             Contentor Docker (Laravel)
+        </p>
+
+        <p class="cartao-acoes">
+            <a href="{{ route('arquitetura') }}" class="botao">
+                Ver Arquitetura da Solução
+            </a>
         </p>
     </div>
 
