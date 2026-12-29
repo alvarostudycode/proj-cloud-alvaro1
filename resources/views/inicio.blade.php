@@ -12,7 +12,7 @@
         </p>
 
         <p>
-            <strong>Versão da Aplicação:</strong> v2.0
+            <strong>Versão da Aplicação:</strong> v2.1
         </p>
 
         <p>
